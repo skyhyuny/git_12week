@@ -225,7 +225,7 @@ view = jobs
 if keyword.strip():
     view = view[view[TITLE_COL].astype(str).str.contains(keyword.strip(), case=False, regex=False, na=False)]
 if sort_on:
-       # (주)·㈜·주식회사 같은 법인 표기를 빼고 실제 회사명 기준으로 정렬
+    # (주)·㈜·주식회사 같은 법인 표기를 빼고 실제 회사명 기준으로 정렬
     view = view.sort_values(SORT_COL, ascending=True, kind='stable',
                             key=lambda s: s.astype(str).str.replace(r'\(주\)|㈜|주식회사|\(유\)|\s', '', regex=True))
 

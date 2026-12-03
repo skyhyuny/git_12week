@@ -1,2 +1,3 @@
 pandas
 requests
+beautifulsoup4  # for Saramin crawler

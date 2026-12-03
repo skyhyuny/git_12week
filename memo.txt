@@ -1,0 +1,4 @@
+﻿12주차 Git 협업 메모
+- Branch_Saramin: 사람인 '데이터분석' 1페이지 수집 (data_tmp/data_saramin.csv)
+- Branch_Jobkorea: 잡코리아 '데이터분석' 1페이지 수집 (data_tmp/data_jobkorea.csv)
+- Branch_Admin: 두 브랜치 병합, requirements.txt 충돌 직접 해결
